@@ -1,5 +1,5 @@
 # Project Regadgets
-#### Name origins from Reverse and Gadgets, Gadgets is a piece of codes impls easy algorithms or functions.
+### 人工时代的遗物，该项目已停止维护更新。
 
 ## Usage
 ##### from regadgets import *
